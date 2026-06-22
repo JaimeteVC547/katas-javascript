@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 9 - Pokémon Aleatorio</title>
+    <script src="Ejercicio9.js" defer></script>
+    <style>
+        body { font-family: sans-serif; text-align: center; padding: 20px; }
+        .random-image { max-width: 250px; margin-top: 20px; }
+        button { padding: 10px 20px; font-size: 16px; cursor: pointer; border-radius: 5px; border: 1px solid #ccc; }
+    </style>
+</head>
+<body>
+    <h1>Tu Pokémon aleatorio de 1ª Generación</h1>
+    <button onclick="window.location.reload();">¡Generar otro!</button>
+    <div>
+        <img class="random-image" alt="Cargando Pokémon...">
+    </div>
+</body>
+</html>
